@@ -1,0 +1,7 @@
+run.log
+out/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+.env
